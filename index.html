@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKORA | Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">BOOK<span>ORA.</span></a>
+
+    <nav>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="books.html">Kitoblar</a>
+        <a href="categories.html">Kategoriyalar</a>
+        <a href="about.html">Biz haqimizda</a>
+        <a href="contact.html">Aloqa</a>
+    </nav>
+
+    <a href="books.html" class="cart">🛒 Kitoblar</a>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <span class="small-title">✦ KITOB SEVUVCHILAR UCHUN</span>
+
+        <h1>Har bir kitobda<br>
+        yangi bir <span>olam.</span></h1>
+
+        <p>
+            Sevimli kitoblaringizni BOOKORA orqali toping.
+            Bilim, ilhom va sarguzashtlar shu yerdan boshlanadi.
+        </p>
+
+        <a href="books.html" class="main-btn">Kitoblarni ko'rish →</a>
+
+        <div class="statistics">
+            <div><h2>500+</h2><p>Kitoblar</p></div>
+            <div><h2>20+</h2><p>Kategoriyalar</p></div>
+            <div><h2>1000+</h2><p>O'quvchilar</p></div>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=700"
+        alt="Kitoblar to'plami">
+    </div>
+</section>
+
+<section class="books-section">
+    <div class="section-title">
+        <div>
+            <span class="small-title">BIZNING TANLOV</span>
+            <h2>Ommabop <span>kitoblar</span></h2>
+        </div>
+        <a href="books.html">Barchasini ko'rish →</a>
+    </div>
+
+    <div class="book-grid">
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500" alt="Kitob 1">
+            <span class="discount">-15%</span>
+            <h3>O'tkan kunlar</h3>
+            <p>Abdulla Qodiriy</p>
+            <div class="price">45 000 so'm</div>
+            <button onclick="addToCart('O‘tkan kunlar', 45000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500" alt="Kitob 2">
+            <h3>Mehrobdan chayon</h3>
+            <p>Abdulla Qodiriy</p>
+            <div class="price">52 000 so'm</div>
+            <button onclick="addToCart('Mehrobdan chayon', 52000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=500" alt="Kitob 3">
+            <span class="discount">-10%</span>
+            <h3>Ikki eshik orasi</h3>
+            <p>O'tkir Hoshimov</p>
+            <div class="price">48 000 so'm</div>
+            <button onclick="addToCart('Ikki eshik orasi', 48000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=500" alt="Kitob 4">
+            <h3>Dunyoning ishlari</h3>
+            <p>O'tkir Hoshimov</p>
+            <div class="price">39 000 so'm</div>
+            <button onclick="addToCart('Dunyoning ishlari', 39000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=500" alt="Kitob 5">
+            <h3>Shum bola</h3>
+            <p>G'afur G'ulom</p>
+            <div class="price">35 000 so'm</div>
+            <button onclick="addToCart('Shum bola', 35000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1513001900722-370f803f498d?w=500" alt="Kitob 6">
+            <h3>Sariq devni minib</h3>
+            <p>Xudoyberdi To'xtaboyev</p>
+            <div class="price">42 000 so'm</div>
+            <button onclick="addToCart('Sariq devni minib', 42000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=500" alt="Kitob 7">
+            <h3>Alkimyogar</h3>
+            <p>Paulo Coelho</p>
+            <div class="price">55 000 so'm</div>
+            <button onclick="addToCart('Alkimyogar', 55000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=500" alt="Kitob 8">
+            <h3>Boy ota, kambag'al ota</h3>
+            <p>Robert Kiyosaki</p>
+            <div class="price">65 000 so'm</div>
+            <button onclick="addToCart('Boy ota, kambag‘al ota', 65000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?w=500" alt="Kitob 9">
+            <h3>Atom odatlar</h3>
+            <p>James Clear</p>
+            <div class="price">72 000 so'm</div>
+            <button onclick="addToCart('Atom odatlar', 72000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=500" alt="Kitob 10">
+            <h3>1984</h3>
+            <p>George Orwell</p>
+            <div class="price">58 000 so'm</div>
+            <button onclick="addToCart('1984', 58000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?w=500" alt="Kitob 11">
+            <h3>Anna Karenina</h3>
+            <p>Lev Tolstoy</p>
+            <div class="price">85 000 so'm</div>
+            <button onclick="addToCart('Anna Karenina', 85000)">🛒 Savatga</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?w=500" alt="Kitob 12">
+            <h3>Kichkina shahzoda</h3>
+            <p>Antuan de Sent-Ekzyuperi</p>
+            <div class="price">32 000 so'm</div>
+            <button onclick="addToCart('Kichkina shahzoda', 32000)">🛒 Savatga</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="offer">
+    <h2>Kitoblar bilan hayotingni boyit!</h2>
+    <p>O'zingga yoqqan kitobni bugun kashf et.</p>
+    <a href="books.html" class="main-btn">Xarid qilish →</a>
+</section>
+
+<footer>
+    <a href="index.html" class="logo">BOOK<span>ORA.</span></a>
+    <p>© 2026 BOOKORA. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
